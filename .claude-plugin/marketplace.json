@@ -187,6 +187,21 @@
         "ref": "v0.5.2",
         "sha": "57aa758e2c8b93c7b3f60050caf5f83713c749d2"
       }
+    },
+    {
+      "name": "ajeg",
+      "description": "The same steps every time, for anything that ends up in a repo or in front of people: a sketch you point at first, a plan before building, a reviewer from another company, and release checks before anything ships. Workflows run in Claude Code; skills and tools also in Codex.",
+      "author": {
+        "name": "House of Solance"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/SolanceLab/ajeg-build.git",
+        "path": "plugin",
+        "ref": "v0.8.3",
+        "sha": "baeb53a17975ed32dfc5d86e39d5d9b8311760af"
+      }
     }
   ]
 }
