@@ -199,8 +199,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/ajeg-build.git",
         "path": "plugin",
-        "ref": "v0.8.6",
-        "sha": "66159c66fde87cfc7039b4383ba990d97a7fedc7"
+        "ref": "v0.8.4",
+        "sha": "8a0308ef2c8cbabb70cb9042131206e219735ef4"
       }
     }
   ]
