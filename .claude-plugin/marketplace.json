@@ -202,6 +202,21 @@
         "ref": "v0.9.0",
         "sha": "62d75a261efef3657752581b14eb5d9efbf585dd"
       }
+    },
+    {
+      "name": "apanih",
+      "description": "Paste a video link: your AI tells you what it says, what is actually true, and what it means for you. Built on mcp-video-analyzer by guimatheus92 (MIT).",
+      "author": {
+        "name": "House of Solance"
+      },
+      "category": "productivity",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/SolanceLab/apanih.git",
+        "path": "plugin",
+        "ref": "v0.1.0",
+        "sha": "4808661945c02bed53476d418a0ea45d94ad523d"
+      }
     }
   ]
 }
