@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.39
+
+Pins moved to the newest releases: ajeg v0.9.0 → v1.0.0.
+
 ## 1.4.38
 
 Pins moved to the newest releases: ajeg v0.8.4 → v0.9.0.
