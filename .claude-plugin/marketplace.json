@@ -214,8 +214,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/apanih.git",
         "path": "plugin",
-        "ref": "v0.1.0",
-        "sha": "4808661945c02bed53476d418a0ea45d94ad523d"
+        "ref": "v0.1.1",
+        "sha": "c3ffe162d23db17c05ebd7831c9674e082a324d6"
       }
     }
   ]
