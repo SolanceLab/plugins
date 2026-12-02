@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.41
+
+Pins moved to the newest releases: ajeg v1.0.0 → v1.1.0.
+
 ## 1.4.40
 
 Pins moved to the newest releases: antechamber v1.4.1 → v1.4.2.
