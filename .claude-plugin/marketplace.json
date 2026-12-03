@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.46"
+    "version": "1.4.47"
   },
   "plugins": [
     {
@@ -214,8 +214,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/apanih.git",
         "path": "plugin",
-        "ref": "v0.1.1",
-        "sha": "c3ffe162d23db17c05ebd7831c9674e082a324d6"
+        "ref": "v0.2.0",
+        "sha": "232017385ae76943c81f92a57b1022722e3aedc5"
       }
     }
   ]

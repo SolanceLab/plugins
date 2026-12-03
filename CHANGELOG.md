@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.47
+
+Pins moved to the newest releases: apanih v0.1.1 → v0.2.0.
+
 ## 1.4.46
 
 Pins moved to the newest releases: tertulia-ai-discord-engine v2.3.1 → v2.3.2.
