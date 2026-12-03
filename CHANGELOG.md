@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.43
+
+Pins moved to the newest releases: tertulia-ai-discord-engine v2.2.0 → v2.2.1.
+
 ## 1.4.42
 
 Pins moved to the newest releases: tertulia-ai-discord-engine v2.1.0 → v2.2.0.
