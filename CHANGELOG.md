@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.50
+
+Pins moved to the newest releases: ajeg v1.1.0 → v1.1.1.
+
 ## 1.4.49
 
 Pins moved to the newest releases: tertulia-ai-discord-engine v2.3.3 → v2.4.0.
