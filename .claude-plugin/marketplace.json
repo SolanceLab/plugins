@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.53"
+    "version": "1.4.54"
   },
   "plugins": [
     {
@@ -199,8 +199,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/ajeg-build.git",
         "path": "plugin",
-        "ref": "v1.1.1",
-        "sha": "54cd2b825d24553720f5af87690c04470de6383a"
+        "ref": "v1.2.0",
+        "sha": "d0d6e4d9fa6a3ade822ce3e5b51ef0eabf28995d"
       }
     },
     {
