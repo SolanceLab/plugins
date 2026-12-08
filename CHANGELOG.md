@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.57
+
+Pins moved to the newest releases: presence-app v2.3.0 → v3.0.0.
+
 ## 1.4.56
 
 Pins moved to the newest releases: scriptorium v2.2.0 → v3.0.0.
