@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.65
+
+Pins moved to the newest releases: stack-guard v1.10.1 → v1.10.2.
+
 ## 1.4.64
 
 Pins moved to the newest releases: presence-app v3.0.1 → v3.0.3.
