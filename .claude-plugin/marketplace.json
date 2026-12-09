@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.58"
+    "version": "1.4.59"
   },
   "plugins": [
     {
@@ -154,8 +154,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/presence-app.git",
         "path": "plugin",
-        "ref": "v3.0.0",
-        "sha": "e984d720bd6f43fdf6eb67b5f9c396d246917bfb"
+        "ref": "v3.0.1",
+        "sha": "f04a1ac4e9715b73086ff4df58b13c0c99241030"
       }
     },
     {
