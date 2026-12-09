@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.66
+
+Pins moved to the newest releases: antechamber v2.0.3 → v2.0.4.
+
 ## 1.4.65
 
 Pins moved to the newest releases: stack-guard v1.10.1 → v1.10.2.
