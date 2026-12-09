@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.60
+
+Pins moved to the newest releases: ajeg v1.2.0 → v1.2.1.
+
 ## 1.4.59
 
 Pins moved to the newest releases: presence-app v3.0.0 → v3.0.1.
