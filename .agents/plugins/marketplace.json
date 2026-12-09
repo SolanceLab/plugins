@@ -115,8 +115,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/presence-app.git",
         "path": "./plugin",
-        "ref": "v3.0.1",
-        "sha": "f04a1ac4e9715b73086ff4df58b13c0c99241030"
+        "ref": "v3.0.3",
+        "sha": "e5a3d251df3f428f7fc0b8025a66e0626d0850c9"
       },
       "policy": {
         "installation": "AVAILABLE",
