@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.58
+
+Pins moved to the newest releases: antechamber v2.0.0 → v2.0.1.
+
 ## 1.4.57
 
 Pins moved to the newest releases: presence-app v2.3.0 → v3.0.0.
