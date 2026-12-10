@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.73
+
+Pins moved to the newest releases: tertulia-ai-discord-engine v2.4.1 → v2.4.2.
+
 ## 1.4.72
 
 Pins moved to the newest releases: antechamber v2.0.5 → v2.1.0.
