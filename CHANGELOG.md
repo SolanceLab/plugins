@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.74
+
+Pins moved to the newest releases: scriptorium v3.1.0 → v3.1.1.
+
 ## 1.4.73
 
 Pins moved to the newest releases: tertulia-ai-discord-engine v2.4.1 → v2.4.2.
