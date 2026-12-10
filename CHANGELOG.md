@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.68
+
+Pins moved to the newest releases: tertulia-ai-discord-engine v2.4.0 → v2.4.1.
+
 ## 1.4.67
 
 Pins moved to the newest releases: presence-app v3.0.3 → v3.0.4.
