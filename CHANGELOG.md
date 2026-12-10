@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.72
+
+Pins moved to the newest releases: antechamber v2.0.5 → v2.1.0.
+
 ## 1.4.71
 
 Pins moved to the newest releases: scriptorium v3.0.0 → v3.1.0.
