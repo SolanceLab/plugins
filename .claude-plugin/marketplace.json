@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.75"
+    "version": "1.4.76"
   },
   "plugins": [
     {
@@ -34,8 +34,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/scriptorium.git",
         "path": "plugin",
-        "ref": "v3.1.1",
-        "sha": "9e2fa366e93c4dce6e1fe8b507090cd33b6c8a41"
+        "ref": "v3.2.0",
+        "sha": "f9ecf204d2695c7d9387d83358856c52bbffd3e9"
       }
     },
     {
