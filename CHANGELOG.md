@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.75
+
+Pins moved to the newest releases: stack-guard v1.10.2 → v1.11.0.
+
 ## 1.4.74
 
 Pins moved to the newest releases: scriptorium v3.1.0 → v3.1.1.
