@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.77
+
+Pins moved to the newest releases: ajeg v1.2.2 → v1.3.0.
+
 ## 1.4.76
 
 Pins moved to the newest releases: scriptorium v3.1.1 → v3.2.0.
