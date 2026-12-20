@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.77"
+    "version": "1.4.78"
   },
   "plugins": [
     {
@@ -64,8 +64,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/tertulia-ai-discord-engine.git",
         "path": "plugin",
-        "ref": "v2.4.2",
-        "sha": "012681f52ce367137fdd6806b0918197d45284da"
+        "ref": "v2.4.3",
+        "sha": "b1d7e1320e5974963d43fa571ffaa507f27192f1"
       }
     },
     {
