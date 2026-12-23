@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Every plugin House of Solance publishes, in one place.",
-    "version": "1.4.79"
+    "version": "1.4.80"
   },
   "plugins": [
     {
@@ -19,8 +19,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/antechamber.git",
         "path": "plugin",
-        "ref": "v2.1.0",
-        "sha": "11f1686298fd1a98dc1fe4f37e8c99ba685ee6af"
+        "ref": "v2.1.1",
+        "sha": "659159cfb1f7bf6a1ec45bf2af7c22f8b14f9fbc"
       }
     },
     {
