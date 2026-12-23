@@ -145,8 +145,8 @@
         "source": "git-subdir",
         "url": "https://github.com/SolanceLab/tertulia-ai-discord-engine.git",
         "path": "./plugin",
-        "ref": "v2.4.3",
-        "sha": "b1d7e1320e5974963d43fa571ffaa507f27192f1"
+        "ref": "v2.4.4",
+        "sha": "5740a62305a6fe0081365e12d7e3fb157d84c425"
       },
       "policy": {
         "installation": "AVAILABLE",
